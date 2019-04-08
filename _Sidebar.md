@@ -1,8 +1,8 @@
 # Marcus Lin
- [Houdini Diary](Quick-start)	 
+ [Houdini Day 1](Marcus_8/4/19_Houdini)	 
 
 # Sean Chng	
- [Houdini Diary](Quick-start)	 	
+ [-](-)	 	
 
 # Lin Yibin	
  [-](-)	
