@@ -5,6 +5,8 @@ To explore:
 3. Houdini for procedural texturing of environment e.g. buildings
 4. Houdini for terrain creation
 
-Reading up:
+Looking up:
 1. Environment pipelines
-2. Lighting 
+2. Lighting
+3. Megascans
+4. Unity Polybrush
