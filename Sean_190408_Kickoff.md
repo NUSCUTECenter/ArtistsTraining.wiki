@@ -6,7 +6,5 @@ To explore:
 4. Houdini for terrain creation
 
 Reading up:
-
-Environment pipelines
-
-Lighting 
+1. Environment pipelines
+2. Lighting 
