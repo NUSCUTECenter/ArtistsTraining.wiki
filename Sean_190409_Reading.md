@@ -1,2 +1,3 @@
-Making Leaves on trees: https://80.lv/articles/stylized-environment-production-in-unity/
+Making Leaves on trees: https://80.lv/articles/stylized-environment-production-in-unity/  
+Important step of transfer mapping vertex normals from a sphere to the leaf cards bunch to make the cards' normals face outward.  
 
