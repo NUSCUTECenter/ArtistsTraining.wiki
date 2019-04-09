@@ -6,4 +6,6 @@ Important step of transfer mapping vertex normals from an enveloping sphere to t
 Applying texture colours in Unity:  
 This guy does texturing with grayscale albedo maps and applies colour in unity and uses a custom shader that allows vertex color and alpha blending.
 
+***
+
 Photogrammetry Tutorial: https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/
