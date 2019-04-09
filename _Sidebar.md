@@ -3,6 +3,7 @@
 
 # Sean Chng	
  [Kickoff](Sean_190408_Kickoff)	 	
+ [Reading](Sean_190409_Reading)
 
 # Lin Yibin	
  [-](-)	
