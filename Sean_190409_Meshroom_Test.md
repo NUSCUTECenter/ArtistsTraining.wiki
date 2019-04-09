@@ -10,4 +10,4 @@ This guy does texturing with grayscale albedo maps and applies colour in unity a
 
 Photogrammetry Tutorial: https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/  
 
-Test run of Meshroom, fail due to non-CUDA graphics card, only can do without depth map calculations on my machine.
+Test run of Meshroom, failed due to non-CUDA graphics card, only can do without depth map calculations on my machine.
