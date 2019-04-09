@@ -3,7 +3,7 @@
 
 # Sean Chng	
  [Kickoff](Sean_190408_Kickoff)  
- [Meshroom_Test](Sean_190409_Meshroom_Test)
+ [Meshroom Test](Sean_190409_Meshroom_Test)
 
 # Lin Yibin	
  [-](-)	
