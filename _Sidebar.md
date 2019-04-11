@@ -4,7 +4,7 @@
 # Sean Chng	
  [Kickoff](Sean_190408_Kickoff)  
  [Meshroom Test](Sean_190409_Meshroom_Test)  
- [Houndini Intro](Sean_190410_Houdini_Intro)
+ [Houdini Intro](Sean_190410_Houdini_Intro)
 
 # Lin Yibin	
  [-](-)	
