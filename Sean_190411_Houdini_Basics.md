@@ -1,0 +1,1 @@
+Absolute basics: https://www.sidefx.com/learn/collections/quickstart-houdinis-interface/
