@@ -4,5 +4,5 @@ Links to a Japanese site for downloading actual terrain data from satellite http
 
 ***
 
-Pipeline for Terrain creation split into many small steps  
+PDG(Procedural Dependency Graph) Pipeline for Terrain creation split into many small steps  
 https://www.sidefx.com/learn/collections/pdg-for-indie-gamedev/
