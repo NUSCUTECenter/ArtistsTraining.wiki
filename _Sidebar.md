@@ -7,6 +7,7 @@
  [Houdini Intro](Sean_190410_Houdini_Intro)  
  [Houdini Basics](Sean_190411_Houdini_Basics)  
  [PDG Pipeline](Sean_190412_PDG_Pipeline)
+ [Heightfields](Sean_190415_Heightfields)
 
 # Lin Yibin	
  [-](-)	
