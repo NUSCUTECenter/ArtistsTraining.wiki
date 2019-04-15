@@ -6,7 +6,7 @@
  [Meshroom Test](Sean_190409_Meshroom_Test)  
  [Houdini Intro](Sean_190410_Houdini_Intro)  
  [Houdini Basics](Sean_190411_Houdini_Basics)  
- [PDG Pipeline](Sean_190412_Terrain)
+ [PDG Pipeline](Sean_190412_PDG_Pipeline)
 
 # Lin Yibin	
  [-](-)	
