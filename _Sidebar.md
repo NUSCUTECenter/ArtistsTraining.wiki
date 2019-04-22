@@ -16,5 +16,6 @@
 
 # Cao Son Tung
  [Week 1 Sum Up](Tung_190415_Week1SumUp)  
- [Week 2 Plan](Tung_190415_Week2Plan)
+ [Week 2 Plan](Tung_190415_Week2Plan)   
+ [Unity 2D Rigging](Tung_190422_Unity PSD Importer & 2D Animation)
   
