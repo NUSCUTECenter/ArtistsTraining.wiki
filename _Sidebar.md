@@ -20,4 +20,5 @@
  [Week 2 Plan](Tung_190415_Week2Plan)   
  [Unity 2D Rigging](Tung_190422_Unity2DAnimation)   
  [Unity Setting Up 2D IK](Tung_190423_Unity_Setting_Up_2D_IK)
+ [Unity Sprite Shape](Tung_190426_Unity_SpriteShape)
   
