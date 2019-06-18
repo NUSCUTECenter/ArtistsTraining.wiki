@@ -11,6 +11,7 @@
  [Houdini Basics](Sean_190418_Houdini_Basics)  
  [Procedural modelling](Sean_190422_Procedural_modelling)  
  [Rohan Dalvi](Sean_190423_Rohan_Dalvi)
+ [Diary](Sean_190424_Diary)
 
 # Lin Yibin	
  [-](-)	
