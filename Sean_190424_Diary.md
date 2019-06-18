@@ -1,9 +1,9 @@
-190424
+190424  
 Procedural modelling for environments
 Model a building in Houdini
 Shrine.hip
 
-190506
+190506  
 Test Modelling Anatomy Parts using Houdini Pipeline
 Muscle.hip
 Outcome: Not as customisable as traditional modelling, Pipeline not suitable
