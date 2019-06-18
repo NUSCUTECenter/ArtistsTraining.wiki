@@ -8,8 +8,8 @@ Test Modelling Anatomy Parts using Houdini Pipeline
 Muscle.hip
 Outcome: Not as customisable as traditional modelling, Pipeline not suitable
 
-190509
-Rigging,Weight Painting and Animation
+190509  
+Rigging,Weight Painting and Animation  
 VR Knee, Animating Strings as Ligaments
 
 190510
