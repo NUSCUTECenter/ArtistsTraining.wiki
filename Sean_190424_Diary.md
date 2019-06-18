@@ -4,8 +4,8 @@ Model a building in Houdini
 Shrine.hip  
 
 190506  
-Test Modelling Anatomy Parts using Houdini Pipeline
-Muscle.hip
+Test Modelling Anatomy Parts using Houdini Pipeline  
+Muscle.hip  
 Outcome: Not as customisable as traditional modelling, Pipeline not suitable
 
 190509  
