@@ -83,6 +83,8 @@ https://www.youtube.com/watch?v=G_uBFM3YUF4
 
 190618  
 Texture Resource Compilation  
+https://www.youtube.com/watch?v=Fi1UG-g1II4  
+https://www.youtube.com/watch?v=Na1gyd6MUKA  
 
 190619  
 Materialise Texture Creation Software  
