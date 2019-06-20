@@ -80,3 +80,12 @@ Clusters
 190613  
 Unity Animation and Timeline  
 https://www.youtube.com/watch?v=G_uBFM3YUF4  
+
+190618  
+Texture Resource Compilation  
+
+190619  
+Materialise Texture Creation Software  
+
+
+
