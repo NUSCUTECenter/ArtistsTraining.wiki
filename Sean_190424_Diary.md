@@ -87,7 +87,8 @@ https://www.youtube.com/watch?v=Fi1UG-g1II4
 https://www.youtube.com/watch?v=Na1gyd6MUKA  
 
 190619  
-Materialise Texture Creation Software  
+Materialize Texture Creation Software  
+http://www.boundingboxsoftware.com/materialize/  
 
 
 
