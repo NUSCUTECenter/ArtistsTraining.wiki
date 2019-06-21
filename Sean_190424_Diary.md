@@ -102,7 +102,8 @@ Allegorithmic PBR Guide:
 Scripting for Texture animation in Unity  
 https://www.youtube.com/watch?v=auVq3TSz20o  
 https://www.youtube.com/watch?v=sXGAfccvnKQ  
-
+Retopology Tools:  
+Instant Meshes: https://www.youtube.com/watch?v=hu4NavAy5f4  
 
 
 
