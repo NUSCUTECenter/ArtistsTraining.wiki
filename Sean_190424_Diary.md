@@ -94,7 +94,7 @@ https://www.substance3d.com/products/substance-alchemist
 Allegorithmic PBR Guide:
 1. Dielectrics reflect a smaller amount of light than metals. The value for common dielectrics would be around 2-5%. In terms of sRGB, the values should be between sRGB 40-75, which overlap the 0.02-0.05 (linear) range.  
 2. The reflectance value for raw metal will be high in the range of 70-100% specular, which we can map to 180-255 sRGB.  
-
+3. If you can’t find an IOR value for a specific material, you can use 4% (0.04 - plastic).
 
 
 
