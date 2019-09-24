@@ -5,6 +5,6 @@ To bypass depth map error, delete these 3 nodes:
 2. DepthMap
 3. DepthMapFilter
 
-Then, wire the output from StructureFromMotion to the input of Meshing.
+Then, wire the output from StructureFromMotion node to the input of Meshing node.
 
 When meshroom process has completed, remember to press Load Model button to view the calculated mesh.
