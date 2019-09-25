@@ -1,11 +1,10 @@
 Depth Map stage of meshroom process fails due to non-cuda-enabled graphics card.
-To bypass depth map error, delete these 3 nodes:
+To bypass depth map error, do "Step 7 - Draft meshing from SfM" from this tutorial: https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/
 
-1. PrepareDenseScene
-2. DepthMap
-3. DepthMapFilter
-
-Then, wire the output from StructureFromMotion node to the input of Meshing node.
+In short,
+1. Delete these 2 nodes: DepthMap and DepthMapFilter
+2. Connect PrepareDenseScene.input ⇒ Meshing.input
+3. Connect PrepareDenseScene.output ⇒ Texturing.inputImages
 
 When meshroom process has completed, remember to press Load Model button to view the calculated mesh.
 
