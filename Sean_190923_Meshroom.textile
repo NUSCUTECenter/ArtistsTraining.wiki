@@ -21,8 +21,8 @@ Therefore, DepthMap nodes are essential and should not be skipped if possible.
 
 Testing on black objects
 
-Black sweater able to be generated.
-Black hair 
+Black sweater possible to be generated.
+Black hair possible to be generated.
 
 ---
 
