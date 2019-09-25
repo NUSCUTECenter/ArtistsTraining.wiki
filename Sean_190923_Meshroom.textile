@@ -13,4 +13,7 @@ When meshroom process has completed, remember to press Load Model button to view
 
 After testing meshroom on a cuda-enabled gpu, results are much better.
 The generated mesh is about 20x more complete.
-Therefore, DepthMap nodes are essential and should not be skipped.
+Therefore, DepthMap nodes are essential and should not be skipped if possible.
+
+---
+
