@@ -8,3 +8,9 @@ To bypass depth map error, delete these 3 nodes:
 Then, wire the output from StructureFromMotion node to the input of Meshing node.
 
 When meshroom process has completed, remember to press Load Model button to view the calculated mesh.
+
+---
+
+After testing meshroom on a cuda-enabled gpu, results are much better.
+The generated mesh is about 20x more complete.
+Therefore, DepthMap nodes are essential and should not be skipped.
