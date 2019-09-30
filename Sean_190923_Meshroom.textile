@@ -1,4 +1,4 @@
-Depth Map stage of meshroom process fails due to non-cuda-enabled graphics card.
+!Capture0.jpg!Depth Map stage of meshroom process fails due to non-cuda-enabled graphics card.
 To bypass depth map error, do "Step 7 - Draft meshing from SfM" from this tutorial: 
 
 https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/
