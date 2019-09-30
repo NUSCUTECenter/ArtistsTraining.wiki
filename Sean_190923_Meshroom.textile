@@ -28,5 +28,7 @@ Black hair possible to be generated.
 
 Testing on human face
 
+Results were not very good.
+
 
 
