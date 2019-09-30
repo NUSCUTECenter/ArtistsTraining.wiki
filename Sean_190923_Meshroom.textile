@@ -30,6 +30,6 @@ Testing on human face
 
 Results were not very good.
 
-!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture7.JPG
+!NUSCUTECenter/ArtistsTraining/master/Capture7.JPG!
 
 
