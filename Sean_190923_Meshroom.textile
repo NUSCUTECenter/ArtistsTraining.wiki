@@ -31,9 +31,12 @@ Testing on human face
 Results were not very good.
 
 !https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture7.JPG!
-!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture7.JPG!
-!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture7.JPG!
-!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture7.JPG!
-!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture7.JPG!
+!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture0.JPG!
+!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture1.JPG!
+!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture2.JPG!
+!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture3.JPG!
+!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture4.JPG!
+!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture5.JPG!
+!https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture6.JPG!
 
  
