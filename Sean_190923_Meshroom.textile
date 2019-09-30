@@ -31,6 +31,7 @@ Testing on human face
 Results were not very good.
 
 <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture7.JPG" height="200">
-<img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture0.JPG" height="200"> <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture1.JPG" height="200"> <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture2.JPG" height="200"> <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture3.JPG" height="200"> <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture4.JPG" height="200">
+<img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture0.JPG" height="200">
+<img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture1.JPG" height="200"> <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture2.JPG" height="200"> <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture3.JPG" height="200"> <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture4.JPG" height="200">
 <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture5.JPG" height="200"> <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/Capture6.JPG" height="200">
  
