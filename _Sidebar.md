@@ -15,7 +15,7 @@
  [Meshroom](Sean_190923_Meshroom)  
 
 # Lin Yibin	
- [Marvelous Designer Basics] (YB_210919_Marvelous_Designer)
+ [Marvelous Designer Basics](YB_210919_Marvelous_Designer)
 
 # Cao Son Tung
  [Week 1 Sum Up](Tung_190415_Week1SumUp)  
