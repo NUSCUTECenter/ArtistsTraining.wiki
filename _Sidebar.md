@@ -13,6 +13,7 @@
  [Rohan Dalvi](Sean_190423_Rohan_Dalvi)  
  [Diary](Sean_190424_Diary)  
  [Meshroom](Sean_190923_Meshroom)  
+ [Human Face](Sean_191003_Human_Face_Texturing)   
 
 # Lin Yibin	
  [Marvelous Designer Basics](YB_210919_Marvelous_Designer)
