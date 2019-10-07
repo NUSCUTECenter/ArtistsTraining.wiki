@@ -5,4 +5,4 @@ Colour of the facial skin follows these rules:
 https://www.youtube.com/watch?v=tZwEKqqFuTU
 
 Used these tips on Yib2
-<img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/YibSkin.png" height="400">
+<img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/YibSkin.png" height="800">
