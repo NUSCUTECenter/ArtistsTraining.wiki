@@ -16,7 +16,7 @@
 
 9. Open Marvelous Designer.
 
-10. Import the obj and load as Avatar.
+10. Import the Avatar obj and load as Avatar.
 
 11. Add a garment that you've created.
 
