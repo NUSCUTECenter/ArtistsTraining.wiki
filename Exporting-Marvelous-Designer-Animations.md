@@ -30,4 +30,7 @@
 
 16. Then go back to Animation tab to record your animation.
 
+17. Export the garment as an obj at the first frame.
+
+18. Export the garment animation as a maya cache.
 
