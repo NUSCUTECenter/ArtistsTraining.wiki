@@ -1,3 +1,5 @@
+## 9 October 2019
+
 ## Study Aim:
 * To find a pipeline that can capture local environment as a skybox in Unity.
 
