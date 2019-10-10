@@ -6,3 +6,21 @@ https://www.youtube.com/watch?v=tZwEKqqFuTU
 
 Used these tips on Yib2
 <img src="https://raw.githubusercontent.com/NUSCUTECenter/ArtistsTraining/master/YibSkin.png" height="800">
+
+How to Sculpt like a Pro in Zbrush:
+https://www.youtube.com/watch?v=0PaYUUvgwYM
+This video explains tips on how to use the brush strokes to create forms.
+Be careful with smoothing brush as it deletes the details
+Also, they stress the importance of the mid-frequency details that are often missed out on.
+
+For e.g. a human face:
+ Low frequency details = Silhouette and major shapes
+High frequency details = The pores
+but don't forget the
+ Mid frequency details = The folding of the skin
+
+For e.g. a sci-fi box:
+ Low frequency details = The main box shape
+High frequency details = The rivets and insets
+but don't forget the
+ Mid frequency details = The medium sized details like maybe some hexagonal bevelling.
